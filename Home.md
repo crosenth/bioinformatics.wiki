@@ -22,7 +22,7 @@ docker images
 REPOSITORY                       TAG                 IMAGE ID            CREATED             SIZE
 ubuntu                           18.04               2c047404e52d        2 weeks ago         63.3MB
 quay.io/biocontainers/infernal   1.1.3--h516909a_0   b679b44fb51b        3 months ago        42.5MB
-drun infernal:1.1.3 echo hello world
+dr infernal:1.1.3 echo hello world
 hello world
 ```
 
