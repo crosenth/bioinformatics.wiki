@@ -138,9 +138,120 @@ GACGAACGCTGGCG
 CGTGCCTAATACATGCA
 ```
 
-### 4. vsearch / ssearch36
+### 4. vsearch
+
+[https://github.com/torognes/vsearch](https://github.com/torognes/vsearch)
+
+usage:
+
+```
+vsearch --usearch_global query.fasta --db refs.fasta --alnout - --id 0 --maxaccepts 1 --strand both --quiet
+vsearch v2.15.1_linux_x86_64, 503.6GB RAM, 128 cores
+Query >seq1
+ %Id   TLen  Target
+100%   1249  NZ_CNNQ02000124_1_1249
+
+ Query  332nt >seq1
+Target 1249nt >NZ_CNNQ02000124
+
+Qry    1 + CGTGGCTCAGGACGAACGCTGGCGGCGTGCCTAATACATGCAAGTAGAACGCTGAAGGAGGAGC 64
+           | ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Tgt   17 + CCTGGCTCAGGACGAACGCTGGCGGCGTGCCTAATACATGCAAGTAGAACGCTGAAGGAGGAGC 80
+
+Qry   65 + TTGCTTCTCTGGATGAGTTGCGAACGGGTGAGTAACGCGTAGGTAACCTGCCTGGTAGCGGGGG 128
+           ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Tgt   81 + TTGCTTCTCTGGATGAGTTGCGAACGGGTGAGTAACGCGTAGGTAACCTGCCTGGTAGCGGGGG 144
+
+Qry  129 + ATAACTATTGGAAACGATAGCTAATACCGCATAAGAGTGGATGTTGCATGACATTTGCTTAAAA 192
+           ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Tgt  145 + ATAACTATTGGAAACGATAGCTAATACCGCATAAGAGTGGATGTTGCATGACATTTGCTTAAAA 208
+
+Qry  193 + GGTGCACTTGCATCACTACCAGATGGACCTGCGTTGTATTAGCTAGTTGGTGGGGTAACGGCTC 256
+           ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Tgt  209 + GGTGCACTTGCATCACTACCAGATGGACCTGCGTTGTATTAGCTAGTTGGTGGGGTAACGGCTC 272
+
+Qry  257 + ACCAAGGCGACGATACATAGCCGACCTGAGAGGGTGATCGGCCACACTGGGACTGAGACACGGC 320
+           ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Tgt  273 + ACCAAGGCGACGATACATAGCCGACCTGAGAGGGTGATCGGCCACACTGGGACTGAGACACGGC 336
+
+Qry  321 + CCAGACTCCTAC 332
+           ||||||||||||
+Tgt  337 + CCAGACTCCTAC 348
+
+332 cols, 331 ids (99.7%), 0 gaps (0.0%)
+```
+
 ### 3. av
+
+[https://github.com/nhoffman/alnvu](https://github.com/nhoffman/alnvu)
+
+```
+av seqs.afa
+sequences 1 to 75 of 100 
+                                  # 00000000000000000000000000000000000000000000000000
+                                  # 00000000000000000000000000000000000000000000000000
+                                  # 00000000111111111122222222223333333333444444444455
+                                  # 23456789012345678901234567890123456789012345678901
+             NC_003028pneumoniae556 TTAATGAGAGTTTGATCCTGGCTCAGGACGAACGCTGGCGGCGTGCCTAA
+             NC_010380pneumoniae630 TTAATGAGAGTTTGATCCTGGCTCAGGACGAACGCTGGCGGCGTGCCTAA
+             NC_011072pneumoniae750 TTAATGAGAGTTTGATCCTGGCTCAGGACGAACGCTGGCGGCGTGCCTAA
+          NZ_LN831051pneumoniaeT159 TTAATGAGAGTTTGATCCTGGCTCAGGACGAACGCTGGCGGCGTGCCTAA
+             NZ_KQ759755gordoniiT19 --AATGAGAGTTTGATCCTGGCTCAGGACGAACGCTGGCGGCGTGCCTAA
+
+
+sequences 1 to 75 of 100 
+                                  # 00000000000000000000000000000000000000000000000000
+                                  # 00000000000000000000000000000000000000000000000011
+                                  # 55555555666666666677777777778888888888999999999900
+                                  # 23456789012345678901234567890123456789012345678901
+             NC_003028pneumoniae556 TACATGCAAGTAGAACG.CTGA.AGGAGGAGCTTG...............
+             NC_010380pneumoniae630 TACATGCAAGTAGAACG.CTGA.AGGAGGAGCTTG...............
+             NC_011072pneumoniae750 TACATGCAAGTAGAACG.CTGA.AGGAGGAGCTTG...............
+          NZ_LN831051pneumoniaeT159 TACATGCAAGTAGAACG.CTGA.AGGAGGAGCTTG...............
+             NZ_KQ759755gordoniiT19 TACATGCAAGTAGAACG.Cac...aGtttAta---ccgtagctaccaacg
+
+sequences 1 to 75 of 100 
+                                  # 00000000000000000000000000000000000000000000000000
+                                  # 11111111111111111111111111111111111111111111111111
+                                  # 00000000111111111122222222223333333333444444444455
+                                  # 23456789012345678901234567890123456789012345678901
+             NC_003028pneumoniae556 .......CTtCTCT....................GGATGAGTTGCGAACG
+             NC_010380pneumoniae630 .......CTtCTCT....................GGATGAGTTGCGAACG
+             NC_011072pneumoniae750 .......CTtCTCT....................GGATGAGTTGCGAACG
+          NZ_LN831051pneumoniaeT159 .......CTtCTCTctacaccctacaccctacacGGATGAGTTGCGAACG
+             NZ_KQ759755gordoniiT19 ctacaccaTagaCT.....................Gtg-AGTTGCGAACG
+```
+
 ### 2. classifier
+
+[https://github.com/crosenth/moose](https://github.com/crosenth/moose)
+
+bash shortcut:
+
+```
+#!/usr/bin/env bash
+threads=100
+image=quay.io/biocontainers/blast:2.10.1--pl526he19e7b1_3
+db=/path/to/nt
+docker run --volume $(pwd):$(pwd) --workdir $(pwd) --volume $db:$db $image \
+  blastn -num_threads $threads -db $db/nt -outfmt "10 qaccver saccver pident staxid" -query $1 | \
+  classify --columns "qaccver,saccver,pident,staxid" | \
+  ./cl
+```
+
+example usage:
+
+```
+cls query.fasta
+|----------+---------------+----------------------------------------------+-----------+-------------+-------------+---------------+-------+----------+-----------|
+| specimen | assignment_id | assignment                                   | best_rank | max_percent | min_percent | min_threshold | reads | clusters | pct_reads |
+|----------+---------------+----------------------------------------------+-----------+-------------+-------------+---------------+-------+----------+-----------|
+| seq1     | 0             | Bacteria*;Streptococcus*;uncultured organism | species   | 100.00      | 96.39       | 0.00          | 1     | 1        | 100.00    |
+|----------+---------------+----------------------------------------------+-----------+-------------+-------------+---------------+-------+----------+-----------|
+```
+
 ### 1. deenurp filter_outliers
 
-special mention: dada2, taxtastic, hgrep / grep, rras
+[https://github.com/nhoffman/deenurp/blob/master/deenurp/subcommands/filter_outliers.py](https://github.com/nhoffman/deenurp/blob/master/deenurp/subcommands/filter_outliers.py)
+
+### special mention: [dada2](https://benjjneb.github.io/dada2/tutorial.html), [taxtastic](https://github.com/fhcrc/taxtastic), hgrep / grep, [rrat](https://github.com/crosenth/rrat)
