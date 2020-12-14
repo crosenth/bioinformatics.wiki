@@ -2,7 +2,14 @@ Welcome to my bioinformatics 10 best tips wiki!
 
 ### 10. Docker
 
+OS-level virtual environments that provides isolation of software, libraries and configurations.
+
 * [https://www.docker.com](https://www.docker.com/)
+
+#### features:
+
+* Isolation of application and package dependencies
+* Pipeline reproducibility
 
 bash shortcut:
 
@@ -28,9 +35,31 @@ hello world
 
 ### 9. Nextflow, aws_batch and scons_batch
 
+Pipeline frameworks and libraries for cloud computing and on-demand scaling of compute resources
+
 * [https://www.nextflow.io](https://www.nextflow.io/)
 * [https://github.com/crosenth/aws_batch](https://github.com/crosenth/aws_batch)
 * [https://github.com/crosenth/scons_batch](https://github.com/crosenth/scons_batch)
+
+```
+nextflow run tutorial.nf --executor awsbatch --queue my-queue 
+N E X T F L O W  ~  version 19.04.0
+executor >  my-queue (3)
+[69/c8ea4a] process > splitLetters   [100%] 1 of 1 ✔
+[84/c8b7f1] process > convertToUpper [100%] 2 of 2 ✔
+HELLO
+WORLD!
+```
+
+```
+scons -v --executor awsbatch --queue my-queue
+SUBMITTED
+RUNNABLE
+STARTING
+HELLO
+WORLD!
+SUCCEEDED
+```
 
 ```
 aws_batch -v --job-queue some-queue --command "nextflow tutorial.nf" docker pull quay-io-biocontainers-nextflow-nf
@@ -47,6 +76,8 @@ SUCCEEDED
 ```
 
 ### 8. csvkit, csvpandas
+
+Command-line tools for converting, modifying and visualizing csv/tsv files
 
 [https://github.com/wireservice/csvkit](https://github.com/wireservice/csvkit)
 [https://github.com/crosenth/csvpandas](https://github.com/crosenth/csvpandas)
@@ -79,6 +110,8 @@ cl blast.csv
 
 ### 7. biopython
 
+Python library of bioinformatics tools for pipeline scripting and application development
+
 [https://biopython.org/](https://biopython.org/)
 
 example usage:
@@ -99,6 +132,8 @@ if __name__ == '__main__':
 
 ### 6. mefetch
 
+A multiprocessed utility for retrieving records and parsing feature tables from NCBI
+
 [https://github.com/crosenth/medirect](https://github.com/crosenth/medirect)
 
 ```
@@ -114,6 +149,8 @@ mefetch -id KN150849 -db nucleotide -email user@ema.il -format ft | ftract --fea
 ```
 
 ### 5. seqmagick
+
+Command-line tools for managing bioinformatics data
 
 [https://github.com/fhcrc/seqmagick](https://github.com/fhcrc/seqmagick)
 
@@ -139,6 +176,8 @@ CGTGCCTAATACATGCA
 ```
 
 ### 4. vsearch
+
+Command-line tools for bioinformatics analysis including sequence searching and clustering
 
 [https://github.com/torognes/vsearch](https://github.com/torognes/vsearch)
 
@@ -183,6 +222,8 @@ Tgt  337 + CCAGACTCCTAC 348
 
 ### 3. av
 
+Command-line tool for multiple alignment visualization
+
 [https://github.com/nhoffman/alnvu](https://github.com/nhoffman/alnvu)
 
 ```
@@ -224,6 +265,8 @@ sequences 1 to 75 of 100
 
 ### 2. classifier
 
+Command-line tool for grouping pair-wise sequence alignments by taxonomy
+
 [https://github.com/crosenth/moose](https://github.com/crosenth/moose)
 
 bash shortcut:
@@ -251,6 +294,8 @@ cls query.fasta
 ```
 
 ### 1. deenurp filter_outliers
+
+Command-line tool for comparing and identifying miss-annotated reference sequences
 
 [https://github.com/nhoffman/deenurp/blob/master/deenurp/subcommands/filter_outliers.py](https://github.com/nhoffman/deenurp/blob/master/deenurp/subcommands/filter_outliers.py)
 
