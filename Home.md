@@ -220,7 +220,7 @@ Tgt  337 + CCAGACTCCTAC 348
 332 cols, 331 ids (99.7%), 0 gaps (0.0%)
 ```
 
-### 3. av
+### 3. alnvu
 
 Command-line tool for multiple alignment visualization
 
