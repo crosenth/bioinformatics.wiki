@@ -1,4 +1,4 @@
-Welcome to my bioinformatics 10 best tips wiki!
+Welcome to my bioinformatics top 10 list of tools and tips for molecular microbiology and microbiome software development!
 
 ### 10. Docker
 
