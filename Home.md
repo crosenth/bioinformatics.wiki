@@ -35,7 +35,7 @@ bash shortcut:
 #!/usr/bin/env bash
 pattern=$1
 shift 1
-image=$(docker images --format "{{.Repository}}:{{.Tag}}" | grep $pattern)
+image=$(docker images --format "{{.Repository}}:{{.Tag}}" | grep $pattern | head --lines 1)
 docker run --volume $(pwd):$(pwd) --workdir $(pwd) $image $@
 ```
 
