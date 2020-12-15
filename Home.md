@@ -31,7 +31,7 @@ OS-level virtual environments that provides isolation of software, libraries and
 bash shortcut:
 
 ```
-cat dr
+% cat dr
 #!/usr/bin/env bash
 pattern=$1
 shift 1
@@ -59,7 +59,7 @@ Pipeline frameworks and libraries for cloud computing and on-demand scaling of c
 * [https://github.com/crosenth/scons_batch](https://github.com/crosenth/scons_batch)
 
 ```
-nextflow run tutorial.nf --executor awsbatch --queue my-queue 
+% nextflow run tutorial.nf --executor awsbatch --queue my-queue 
 N E X T F L O W  ~  version 19.04.0
 executor >  my-queue (3)
 [69/c8ea4a] process > splitLetters   [100%] 1 of 1 ✔
@@ -69,7 +69,7 @@ WORLD!
 ```
 
 ```
-scons -v --executor awsbatch --queue my-queue
+% scons -v --executor awsbatch --queue my-queue
 SUBMITTED
 RUNNABLE
 STARTING
@@ -79,7 +79,7 @@ SUCCEEDED
 ```
 
 ```
-aws_batch -v --job-queue some-queue --command "nextflow tutorial.nf" docker pull quay-io-biocontainers-nextflow-nf
+% aws_batch -v --job-queue some-queue --command "nextflow tutorial.nf" docker pull quay-io-biocontainers-nextflow-nf
 SUBMITTED
 RUNNABLE
 STARTING
@@ -102,7 +102,7 @@ Command-line tools for converting, modifying and visualizing csv/tsv files
 bash shortcut:
 
 ```
-cat cl
+% cat cl
 #!/usr/bin/env bash
 csvpandas look "$@" | less -S
 ```
@@ -134,7 +134,7 @@ Python library of bioinformatics tools for pipeline scripting and application de
 example usage:
 
 ```
-cat example.py
+% cat example.py
 #!/usr/bin/env python3
 import sys
 
@@ -154,7 +154,7 @@ A multiprocessed utility for retrieving records and parsing feature tables from 
 [https://github.com/crosenth/medirect](https://github.com/crosenth/medirect)
 
 ```
-mefetch -id KN150849 -db nucleotide -email user@ema.il -format ft | ftract --feature rrna:product:16s
+% mefetch -id KN150849 -db nucleotide -email user@ema.il -format ft | ftract --feature rrna:product:16s
 id,seq_start,seq_stop,strand
 KN150849.1,594136,595654,2
 KN150849.1,807985,809503,2
@@ -162,7 +162,7 @@ KN150849.1,2227751,2229271,1
 ```
 
 ```
-mefetch -id KN150849 -db nucleotide -email user@ema.il -format ft | ftract --feature rrna:product:16s | mefetch -db nucleotide -email user@ema.il -csv -format gb -out KN150849.gb
+% mefetch -id KN150849 -db nucleotide -email user@ema.il -format ft | ftract --feature rrna:product:16s | mefetch -db nucleotide -email user@ema.il -csv -format gb -out KN150849.gb
 ```
 
 ### 5. seqmagick
@@ -174,7 +174,7 @@ Command-line tools for managing bioinformatics data
 bash shortcut:
 
 ```
-grep seqmagick ~/.bashrc
+% grep seqmagick ~/.bashrc
 alias sc='seqmagick convert'
 alias si='seqmagick info'
 ```
@@ -182,10 +182,10 @@ alias si='seqmagick info'
 example usage:
 
 ```
-si seqs.fasta
+% si seqs.fasta
 name        alignment    min_len   max_len   avg_len  num_seqs
 seqs.fasta  FALSE              5       120        12        71
-sc --head 2 seqs.fasta -
+% sc --head 2 seqs.fasta -
 >seq1
 GACGAACGCTGGCG
 >seq2
@@ -201,7 +201,7 @@ Command-line tools for bioinformatics analysis including sequence searching and 
 usage:
 
 ```
-vsearch --usearch_global query.fasta --db refs.fasta --alnout - --id 0 --maxaccepts 1 --strand both --quiet
+% vsearch --usearch_global query.fasta --db refs.fasta --alnout - --id 0 --maxaccepts 1 --strand both --quiet
 vsearch v2.15.1_linux_x86_64, 503.6GB RAM, 128 cores
 Query >seq1
  %Id   TLen  Target
@@ -244,7 +244,7 @@ Command-line tool for multiple alignment visualization
 [https://github.com/nhoffman/alnvu](https://github.com/nhoffman/alnvu)
 
 ```
-av seqs.afa
+% av seqs.afa
 sequences 1 to 75 of 100 
                                   # 00000000000000000000000000000000000000000000000000
                                   # 00000000000000000000000000000000000000000000000000
@@ -289,6 +289,7 @@ Command-line tool for grouping pair-wise sequence alignments by taxonomy
 bash shortcut:
 
 ```
+% cat cls
 #!/usr/bin/env bash
 threads=100
 image=quay.io/biocontainers/blast:2.10.1--pl526he19e7b1_3
@@ -302,7 +303,7 @@ docker run --volume $(pwd):$(pwd) --workdir $(pwd) --volume $db:$db $image \
 example usage:
 
 ```
-cls query.fasta
+% cls query.fasta
 |----------+---------------+----------------------------------------------+-----------+-------------+-------------+---------------+-------+----------+-----------|
 | specimen | assignment_id | assignment                                   | best_rank | max_percent | min_percent | min_threshold | reads | clusters | pct_reads |
 |----------+---------------+----------------------------------------------+-----------+-------------+-------------+---------------+-------+----------+-----------|
