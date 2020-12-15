@@ -103,8 +103,8 @@ SUCCEEDED
 
 Command-line tools for converting, modifying and visualizing csv/tsv files
 
-[https://github.com/wireservice/csvkit](https://github.com/wireservice/csvkit)
-[https://github.com/crosenth/csvpandas](https://github.com/crosenth/csvpandas)
+* [https://github.com/wireservice/csvkit](https://github.com/wireservice/csvkit)
+* [https://github.com/crosenth/csvpandas](https://github.com/crosenth/csvpandas)
 
 bash shortcut:
 
@@ -161,7 +161,7 @@ A multiprocessed utility for retrieving records and parsing feature tables from 
 [https://github.com/crosenth/medirect](https://github.com/crosenth/medirect)
 
 ```
-% mefetch -id KN150849 -db nucleotide -email user@ema.il -format ft -proc 8 | ftract --feature rrna:product:16s
+% mefetch -id KN150849 -db nucleotide -email user@ema.il -format ft | ftract --feature rrna:product:16s
 id,seq_start,seq_stop,strand
 KN150849.1,594136,595654,2
 KN150849.1,807985,809503,2
@@ -169,7 +169,7 @@ KN150849.1,2227751,2229271,1
 ```
 
 ```
-% mefetch -id KN150849 -db nucleotide -email user@ema.il -format ft -proc 8 | ftract --feature rrna:product:16s | mefetch -db nucleotide -email user@ema.il -csv -format gb -out KN150849.gb -proc 8
+% mefetch -id accessions.txt -db nucleotide -email user@ema.il -format ft -proc 8 | ftract --feature rrna:product:16s | mefetch -db nucleotide -email user@ema.il -csv -format gb -out 16s.gb -proc 8
 ```
 
 ### 5. seqmagick
@@ -299,10 +299,7 @@ bash shortcut:
 % cat cls
 #!/usr/bin/env bash
 threads=100
-image=quay.io/biocontainers/blast:2.10.1--pl526he19e7b1_3
-db=/path/to/nt
-docker run --volume $(pwd):$(pwd) --workdir $(pwd) --volume $db:$db $image \
-  blastn -num_threads $threads -db $db/nt -outfmt "10 qaccver saccver pident staxid" -query $1 | \
+dr blast blastn -num_threads $threads -db /path/to/nt -outfmt "10 qaccver saccver pident staxid" -query $1 | \
   classify --columns "qaccver,saccver,pident,staxid" | \
   ./cl
 ```
