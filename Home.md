@@ -2,7 +2,7 @@ Welcome to my bioinformatics top 10 list of tools and tips for molecular microbi
 
 ### 11. Blast
 
-Smith-Waterman local alignment tool that uses a seed/kmer based indexing heuristic to shrink down the search space.  The New York
+Smith-Waterman local alignment tool that uses a seed/kmer based indexing heuristic to minimize the search space.  The New York
 Times calls it the "Google of biological research".  It is the most widely used Bioinformatics tool.
 
 [https://blast.ncbi.nlm.nih.gov/](https://blast.ncbi.nlm.nih.gov/Blast.cgi?PROGRAM=blastn&PAGE_TYPE=BlastSearch&LINK_LOC=blasthome)
