@@ -1,5 +1,22 @@
 Welcome to my bioinformatics top 10 list of tools and tips for molecular microbiology and microbiome software development!
 
+### 11. Blast
+
+Smith-Waterman local alignment tool that uses a seed/kmer based indexing heuristic to shrink down the search space.  The New York
+Times calls it the "Google of biological research".  It is the most widely used Bioinformatics tool.
+
+[https://blast.ncbi.nlm.nih.gov/](https://blast.ncbi.nlm.nih.gov/Blast.cgi?PROGRAM=blastn&PAGE_TYPE=BlastSearch&LINK_LOC=blasthome)
+
+![web_blast](https://user-images.githubusercontent.com/1760683/102251150-44dae480-3eb9-11eb-95d4-7ced62728cd3.png)
+
+[https://ftp.ncbi.nlm.nih.gov/blast/executables/LATEST/](https://ftp.ncbi.nlm.nih.gov/blast/executables/LATEST/)
+
+![blast_bin](https://user-images.githubusercontent.com/1760683/102251694-0265d780-3eba-11eb-9ebc-d608122add0a.png)
+
+[https://quay.io/repository/biocontainers/blast](https://quay.io/repository/biocontainers/blast)
+
+![blast_docker](https://user-images.githubusercontent.com/1760683/102252024-6a1c2280-3eba-11eb-9c48-bb66e23675fe.png)
+
 ### 10. Docker
 
 OS-level virtual environments that provides isolation of software, libraries and configurations.
