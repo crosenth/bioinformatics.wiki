@@ -73,13 +73,20 @@ WORLD!
 SUBMITTED
 RUNNABLE
 STARTING
+printf 'HELLO WORLD!' | split -b 6 - chunk_
+SUCCEEDED
+SUBMITTED
+RUNNABLE
+STARTING
+cat chunk_aa | tr '[a-z]' '[A-Z]'
+cat chunk_ab | tr '[a-z]' '[A-Z]'
 HELLO
 WORLD!
 SUCCEEDED
 ```
 
 ```
-% aws_batch -v --job-queue some-queue --command "nextflow tutorial.nf" docker pull quay-io-biocontainers-nextflow-nf
+% aws_batch -v --job-queue my-queue --command "nextflow run tutorial.nf --executor local" quay-io-biocontainers-nextflow-nf
 SUBMITTED
 RUNNABLE
 STARTING
