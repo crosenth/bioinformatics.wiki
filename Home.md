@@ -110,7 +110,7 @@ csvpandas look "$@" | less -S
 example usage:
 
 ```
-cl blast.csv
+% cl blast.csv
 |------+---------+----------------------------------+------------|
 | name | rank    | tax_name                         | likelihood |
 |------+---------+----------------------------------+------------|
