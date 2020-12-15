@@ -317,4 +317,4 @@ Command-line tool for comparing and identifying miss-annotated reference sequenc
 
 [https://github.com/nhoffman/deenurp/blob/master/deenurp/subcommands/filter_outliers.py](https://github.com/nhoffman/deenurp/blob/master/deenurp/subcommands/filter_outliers.py)
 
-### special mention: [dada2](https://benjjneb.github.io/dada2/tutorial.html), [taxtastic](https://github.com/fhcrc/taxtastic), hgrep / grep, [rrat](https://github.com/crosenth/rrat)
+### special mention: [dada2](https://benjjneb.github.io/dada2/tutorial.html), [taxtastic](https://github.com/fhcrc/taxtastic), hgrep / [grep](https://www.gnu.org/software/grep/manual/grep.html), [rrat](https://github.com/crosenth/rrat), [pplacer](https://matsen.fhcrc.org/pplacer/), [epa-ng](https://github.com/Pbdas/epa-ng), [Infernal](http://eddylab.org/infernal/), [muscle](https://www.drive5.com/muscle/)
