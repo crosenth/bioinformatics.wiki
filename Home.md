@@ -86,7 +86,7 @@ SUCCEEDED
 ```
 
 ```
-% aws_batch -v --job-queue my-queue --command "nextflow run tutorial.nf --executor local" quay-io-biocontainers-nextflow-nf
+% aws_batch -v --job-queue my-queue --command "nextflow run tutorial.nf --executor local" quay-io-biocontainers-nextflow
 SUBMITTED
 RUNNABLE
 STARTING
