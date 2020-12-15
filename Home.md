@@ -50,13 +50,13 @@ quay.io/biocontainers/infernal   1.1.3--h516909a_0   b679b44fb51b        3 month
 hello world
 ```
 
-### 9. Nextflow, aws_batch and scons_batch
+### 9. Nextflow, scons_batch and aws_batch
 
 Pipeline frameworks and libraries for cloud computing and on-demand scaling of compute resources
 
 * [https://www.nextflow.io](https://www.nextflow.io/)
-* [https://github.com/crosenth/aws_batch](https://github.com/crosenth/aws_batch)
 * [https://github.com/crosenth/scons_batch](https://github.com/crosenth/scons_batch)
+* [https://github.com/crosenth/aws_batch](https://github.com/crosenth/aws_batch)
 
 ```
 % nextflow run tutorial.nf --executor awsbatch --queue my-queue 
