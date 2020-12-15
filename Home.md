@@ -154,7 +154,7 @@ A multiprocessed utility for retrieving records and parsing feature tables from 
 [https://github.com/crosenth/medirect](https://github.com/crosenth/medirect)
 
 ```
-% mefetch -id KN150849 -db nucleotide -email user@ema.il -format ft | ftract --feature rrna:product:16s
+% mefetch -id KN150849 -db nucleotide -email user@ema.il -format ft -proc 8 | ftract --feature rrna:product:16s
 id,seq_start,seq_stop,strand
 KN150849.1,594136,595654,2
 KN150849.1,807985,809503,2
@@ -162,7 +162,7 @@ KN150849.1,2227751,2229271,1
 ```
 
 ```
-% mefetch -id KN150849 -db nucleotide -email user@ema.il -format ft | ftract --feature rrna:product:16s | mefetch -db nucleotide -email user@ema.il -csv -format gb -out KN150849.gb
+% mefetch -id KN150849 -db nucleotide -email user@ema.il -format ft -proc 8 | ftract --feature rrna:product:16s | mefetch -db nucleotide -email user@ema.il -csv -format gb -out KN150849.gb -proc 8
 ```
 
 ### 5. seqmagick
