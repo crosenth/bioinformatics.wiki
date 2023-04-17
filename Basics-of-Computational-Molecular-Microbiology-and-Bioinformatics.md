@@ -1,12 +1,18 @@
-Answering three question:
+This page will discuss three topics:
 
-1. Basics of Bionformatics alignment tools
-2. Metagenimics pipeline design ideas
-3. “MolMicro: what the heck do they really do?”
+1. Sequence alignment
+2. Sequence searching
+3. Sequence classification
 
-Core sequence alignment algo: Smith-Waterman
+And from the group top questions page:
 
-Came out in a 1981 2-page letter to the Journal of Molecular Biology with a short proof and a single example.
+“MolMicro: what the heck do they really do?”
+
+## Sequence alignments - The Smith-Waterman sequence alignment
+
+1981 3-page "Letter to the Editor" to the Journal of Molecular Biology: https://dornsife.usc.edu/assets/sites/516/docs/papers/msw_papers/msw-042.pdf
+
+### The great
 
 Offers a guaranteed optimal alignment based on chosen scoring values: 
 
@@ -15,17 +21,27 @@ b. mismatches penalty (or reward)
 c. matches
 d. Substitution matrix can be provided with more detailed scoring depending on mutation rate probabilities
 
-Using a Example alignments
+### The not great
 
-…
+Big O(n<sup>2</sup>)
 
-Big O is O(n^2) and you can see that in this example Python implementation with the double For loop
+![Screenshot from 2023-04-17 09-29-42](https://user-images.githubusercontent.com/1760683/232554453-af061e9f-ce22-4247-b2ca-df4ff9b11b38.png)
 
-…
+![Screenshot from 2023-04-17 09-30-32](https://user-images.githubusercontent.com/1760683/232556137-ca26ecc1-2319-493d-b1a1-aee8abbe62d3.png)
 
-In the world of computer science a computer algorithm with Big O is considered bad:
+Example SW opimization:
 
-… Horrible chart
+https://reader.elsevier.com/reader/sd/pii/S0019995885800462
+
+### Tools
+
+Favorite SW command line tool:
+
+![Screenshot from 2023-04-17 10-05-00](https://user-images.githubusercontent.com/1760683/232558580-b7f262cb-4af9-44e6-b7a0-d56ebcc55362.png)
+
+https://github.com/wrpearson/fasta36
+
+## Sequence searching
 
 Core searching algo: k-mer dictionary method
 
@@ -62,3 +78,6 @@ None of these packages I think we should be using, only that I use them a lot.
 My next project is to increase the classification algos in our pipelines. 
 
  
+***
+
+***
