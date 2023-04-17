@@ -10,7 +10,7 @@ And from the group top questions page:
 
 ## Sequence alignments 
 
-### The Smith-Waterman sequence alignment algo
+### Smith-Waterman algo
 
 1981 3-page "Letter to the Editor" to the Journal of Molecular Biology: 
 
