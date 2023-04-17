@@ -43,21 +43,40 @@ https://github.com/wrpearson/fasta36
 
 ## Sequence searching
 
-Core searching algo: k-mer dictionary method
+k-mer dictionary method: O(1)
 
-Reference sequences are broken chunks of length k and loaded into a dictionary or database.  Query sequence is also broken up into k chunks and searched with in the dictionary/database and a hit count is returned. 
+Query and target sequences are broken chunks of length k.  Target sequences are put into memory in the form of a dictionary.  Query chunks are then searched against that dictionary.
 
-1. Can be used for classification but not an alignment algo
-2. Often used to reduce the set of sequences for alignment
-3. Many alignment algos contain a mix of both methods, most famous example BLAST
+![Illustration-of-the-k-mer-counting-Long-sequence-a-sequence-read-Length-3-sequence](https://user-images.githubusercontent.com/1760683/232562975-1a2243f0-d7cb-4336-8524-4b2e6ac3272c.png)
 
-Big O is 1
+1. Not an alignment algo but can be used for sequence classification
+2. Often used in modern alignment tools to reduce the number of sequences for alignment
+3. Most famous example is BLAST
 
-Example is Kraken2 which we are evaluating as part of a Metagenomics pipeline.  Kraken2 returns kmer hits in a highly organized/optimized database of kmers.
+### BLAST
 
-All sequence aligners, regardless of how magnitudes great they claim to be in their manuscripts have a Big O of (n^2).  All receive their speed benefits by either reducing the alignment space or optimizing for very specific use cases.  Anything that naively reduces the number of sequence alignments can be referred to as a heuristic which ultimately degrades the result quality.  The most common forms of heuristics are the k-mer strategy, sorting and grouping reference sequences to limit the number of searched/aligned sequences. 
+* Most famous sequence alignment algo
+* Reduces the alignment space by first doing a kmer search
+* Uses the kmer matches to aid SW alignments
 
-Multiple alignments – Many different ways to do it but all rely on at least 1 pairwise alignment with every other sequence or some kind of consensus sequence or consensus model (usually Hidden Markov Model) when adding a new sequence to the multiple alignment.  Before Bioinformatics Hidden Markov Models were used in weather forecasting like in the 10 day weather forecast or on wall street to predict stock prices.
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC441573/
+
+### Kraken2
+
+* Classification algo; does not return sequence alignments
+* Groups database sequences by taxa and chooses a representative kmer seed (LCA) to be put into memory
+
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6883579/
+
+### Classification
+
+Turn specimens into biological taxonomy classifications
+
+![Screenshot from 2023-04-17 10-46-17](https://user-images.githubusercontent.com/1760683/232567896-b1caed1e-e6a5-49f2-99a0-d342c53361fe.png)
+
+## Multiple alignments
+
+Many different ways to do it but all rely on at least 1 pairwise alignment with every other sequence or some kind of consensus sequence or consensus model (usually Hidden Markov Model) when adding a new sequence to the multiple alignment.  Before Bioinformatics Hidden Markov Models were used in weather forecasting like in the 10 day weather forecast or on wall street to predict stock prices.
 
 Multiple alignments are the backbone of phylogenetics which is really the backbone for how we curate reference sequences.  In general, phylogenetics offer a way to group and sort sequences and ultimately phylogentic trees.  
 
@@ -81,3 +100,19 @@ My next project is to increase the classification algos in our pipelines.
 ***
 
 ***
+
+### 16S in-house pipeline
+
+1. Specimen - abscess, mucus, piece of flesh, a dolphin fin
+1. Make DNA
+1. Amplify a gene (16S gene)
+1. Sequence DNA
+1. Process DNA - dada2
+1. BLAST DNA
+1. Groups results by taxonomy and SW alignment identity (bases pair differences)
+1. Generate a report
+1. Lab researchers validate results
+
+### In-house phylogeny reference database curation
+
+
