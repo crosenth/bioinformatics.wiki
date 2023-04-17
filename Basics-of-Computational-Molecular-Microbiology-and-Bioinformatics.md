@@ -16,7 +16,7 @@ And from the group top questions page:
 
 https://dornsife.usc.edu/assets/sites/516/docs/papers/msw_papers/msw-042.pdf
 
-### The great
+#### The great
 
 Offers a guaranteed optimal alignment based on chosen scoring values: 
 
@@ -25,7 +25,7 @@ b. mismatches penalty (or reward)
 c. matches
 d. Substitution matrix can be provided with more detailed scoring depending on mutation rate probabilities
 
-### The not great
+#### The not great
 
 Big O(n<sup>2</sup>)
 
@@ -44,6 +44,8 @@ Favorite SW command line tool:
 ![Screenshot from 2023-04-17 10-05-00](https://user-images.githubusercontent.com/1760683/232558580-b7f262cb-4af9-44e6-b7a0-d56ebcc55362.png)
 
 https://github.com/wrpearson/fasta36
+
+### There is another method
 
 ## Sequence searching
 
