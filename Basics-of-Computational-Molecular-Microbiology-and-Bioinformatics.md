@@ -8,7 +8,9 @@ And from the group top questions page:
 
 “MolMicro: what the heck do they really do?”
 
-## Sequence alignments - The Smith-Waterman sequence alignment
+## Sequence alignments 
+
+### The Smith-Waterman sequence alignment algo
 
 1981 3-page "Letter to the Editor" to the Journal of Molecular Biology: 
 
