@@ -10,7 +10,9 @@ And from the group top questions page:
 
 ## Sequence alignments - The Smith-Waterman sequence alignment
 
-1981 3-page "Letter to the Editor" to the Journal of Molecular Biology: https://dornsife.usc.edu/assets/sites/516/docs/papers/msw_papers/msw-042.pdf
+1981 3-page "Letter to the Editor" to the Journal of Molecular Biology: 
+
+https://dornsife.usc.edu/assets/sites/516/docs/papers/msw_papers/msw-042.pdf
 
 ### The great
 
