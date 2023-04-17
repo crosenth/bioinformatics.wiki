@@ -33,19 +33,23 @@ Big O(n<sup>2</sup>)
 
 ![Screenshot from 2023-04-17 09-30-32](https://user-images.githubusercontent.com/1760683/232556137-ca26ecc1-2319-493d-b1a1-aee8abbe62d3.png)
 
+![Screenshot from 2023-04-17 15-58-49](https://user-images.githubusercontent.com/1760683/232628163-2b570d4d-490d-4be7-9d1a-7359c8df1928.png)
+
 Example SW opimization:
 
 https://reader.elsevier.com/reader/sd/pii/S0019995885800462
 
-### Tools
+### ssearch36
 
-Favorite SW command line tool:
+Favorite SW command line tool part of the fasta36 package
 
 ![Screenshot from 2023-04-17 10-05-00](https://user-images.githubusercontent.com/1760683/232558580-b7f262cb-4af9-44e6-b7a0-d56ebcc55362.png)
 
 https://github.com/wrpearson/fasta36
 
 ### There is another method
+
+![cute-cartoon-eyes-looking-down-15469 (1)](https://user-images.githubusercontent.com/1760683/232616366-f3a75849-8317-4ad9-8631-369bc3bffbad.png)
 
 ## Sequence searching
 
