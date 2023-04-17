@@ -71,7 +71,7 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6883579/
 ## Multiple alignments (MSA)
 
 1. Relies on lots of pairwise alignments with some optimizations.
-2. The latest multiple sequence algos use a heuristic of creating an accurate multiple alignment from ~10k+ highly similar sequences (usually the same gene) to then generate either a consensus sequence or alignment model.  That consensus/model is then used to reduce the complexity of creating and adding new sequences to the MSA.
+2. The latest multiple sequence algos use a heuristic of creating an accurate multiple alignment from a small number of highly similar sequences (usually from the same gene) to then generate either a consensus sequence or alignment model.  That consensus/model is then used to reduce the complexity of creating and adding new sequences to the MSA.
 
 ### Hidden Markov Chain Sequence Alignment Model
 
