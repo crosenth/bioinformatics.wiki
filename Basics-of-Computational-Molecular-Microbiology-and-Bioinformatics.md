@@ -89,7 +89,7 @@ Multiple alignments are the backbone of phylogenetics which is really the backbo
 
 Favorite molmicro tools and software packages:
 
-### Classification
+## Sequence classification
 
 Sequence classification is the core of what we do in our group.
 
