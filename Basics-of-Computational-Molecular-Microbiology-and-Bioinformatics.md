@@ -68,38 +68,36 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC441573/
 
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6883579/
 
+## Multiple alignments (MSA)
+
+1. Relies on lots of pairwise alignments with some optimizations.
+2. The latest multiple sequence algos use a heuristic of creating an accurate multiple alignment from ~10k+ highly similar sequences (usually the same gene) to then generate either a consensus sequence or alignment model.  That consensus/model is then used to reduce the complexity of creating and adding new sequences to the MSA.
+
+### Hidden Markov Chain Sequence Alignment Model
+
+Fav MSA tool:
+
+HMMER (HMALIGN and HMSEARCH) and Infernal (CMALIGN and CMSEARCH) - http://eddylab.org/
+
+Initial multiple alignment is extremely costly but adding subsequent sequences has O(n) complexity.
+
+Hidden Markov chain is used to predict weather forecasts and stock market values.
+
+Multiple alignments are the backbone of phylogenetics which is really the backbone for how we curate reference sequences.  In general, phylogenetics offer a way to group and sort sequences and create phylogentic trees.
+
+Favorite molmicro tools and software packages:
+
 ### Classification
+
+Sequence classification is the core of what we do in our group.
 
 Turn specimens into biological taxonomy classifications
 
 ![Screenshot from 2023-04-17 10-46-17](https://user-images.githubusercontent.com/1760683/232567896-b1caed1e-e6a5-49f2-99a0-d342c53361fe.png)
 
-## Multiple alignments
+Classifications are made with a lot of different techniques
 
-Many different ways to do it but all rely on at least 1 pairwise alignment with every other sequence or some kind of consensus sequence or consensus model (usually Hidden Markov Model) when adding a new sequence to the multiple alignment.  Before Bioinformatics Hidden Markov Models were used in weather forecasting like in the 10 day weather forecast or on wall street to predict stock prices.
-
-Multiple alignments are the backbone of phylogenetics which is really the backbone for how we curate reference sequences.  In general, phylogenetics offer a way to group and sort sequences and ultimately phylogentic trees.  
-
-I primarily work on dev pipeline but also I work with Noah on curating reference databases using phylogentics to increase the ultimate alignment quality while reducing the alignment space for our pipelines.
-
-Favorite molmicro tools and software packages:
-
-ssearch36 – Command line Smith-Waterman application
-HMMER (HMALIGN and HMSEARCH) and Infernal (CMALIGN and CMSEARCH) – For creating multiple alignments.
-MUSCLE – decent iterative multiple alignment tool
-VSEARCH – Searching
-BLAST – Aligning
-
-Favorite Python packages – Biopython, itertools, collections, csv, pandas for large data situations
-
-None of these packages I think we should be using, only that I use them a lot.
-
-My next project is to increase the classification algos in our pipelines. 
-
- 
-***
-
-***
+![Screenshot from 2023-04-17 12-57-24](https://user-images.githubusercontent.com/1760683/232596688-d3912a20-778a-4c43-a878-88ed8a1d9084.png)
 
 ### 16S in-house pipeline
 
@@ -113,6 +111,9 @@ My next project is to increase the classification algos in our pipelines.
 1. Generate a report
 1. Lab researchers validate results
 
-### In-house phylogeny reference database curation
+## Future projects
 
+1. Using 1,600 base pair 16S taxonomy data to optimize classifications using average base pair differences
+
+![by_rank](https://user-images.githubusercontent.com/1760683/232597470-fe90130f-511d-4e0c-9851-d26404f3aadf.png)
 
