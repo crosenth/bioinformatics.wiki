@@ -63,7 +63,7 @@ https://en.wikipedia.org/wiki/Heuristic_(computer_science)
 
 ### k-mer dictionary method: O(1)
 
-Query and target sequences are broken chunks of length k.  Target sequences are put into memory in the form of a dictionary.  Query chunks are then searched against that dictionary.
+Query and target sequences are divided into substrings of length k.  Target substrings are put into memory in the form of a dictionary data structure.  Query substrings are then searched against that dictionary.
 
 ![Illustration-of-the-k-mer-counting-Long-sequence-a-sequence-read-Length-3-sequence](https://user-images.githubusercontent.com/1760683/232562975-1a2243f0-d7cb-4336-8524-4b2e6ac3272c.png)
 
