@@ -123,7 +123,7 @@ Classifications are made using lot of different techniques
 1. BLAST DNA
 1. Groups results by taxonomy and SW alignment identity (bases pair differences)
 1. Generate a report
-1. Lab researchers validate results
+1. Directors and lab researchers validate results
 
 ## Future projects
 
