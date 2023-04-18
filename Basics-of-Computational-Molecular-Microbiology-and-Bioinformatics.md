@@ -84,7 +84,9 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC441573/
 * Classification algo; does not return sequence alignments
 * Groups database sequences by taxa and chooses a representative kmer seed (LCA) to be put into memory
 
-https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6883579/
+"Kraken, uses a memory-intensive algorithm that associates short genomic substrings (k-mers) with the lowest common ancestor (LCA) taxa."
+
+- https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6883579/
 
 ## Multiple alignments (MSA)
 
