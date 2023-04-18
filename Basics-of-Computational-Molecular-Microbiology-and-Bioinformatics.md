@@ -12,7 +12,7 @@ And from the group top questions page:
 
 ### Needleman-Wunsch and Smith-Waterman (SW) algos
 
-1970 and updated in 1981 by SW
+Published in 1970 and updated in 1981 by SW
 
 https://www.sciencedirect.com/science/article/pii/0022283670900574
 
