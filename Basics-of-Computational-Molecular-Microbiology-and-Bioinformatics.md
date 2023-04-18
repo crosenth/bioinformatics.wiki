@@ -109,7 +109,7 @@ Turn specimens into biological taxonomy classifications
 
 ![Screenshot from 2023-04-17 10-46-17](https://user-images.githubusercontent.com/1760683/232567896-b1caed1e-e6a5-49f2-99a0-d342c53361fe.png)
 
-Classifications are made with a lot of different techniques
+Classifications are made using lot of different techniques
 
 ![Screenshot from 2023-04-17 12-57-24](https://user-images.githubusercontent.com/1760683/232596688-d3912a20-778a-4c43-a878-88ed8a1d9084.png)
 
