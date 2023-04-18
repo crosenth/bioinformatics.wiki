@@ -10,9 +10,11 @@ And from the group top questions page:
 
 ## Sequence alignments 
 
-### Smith-Waterman algo
+### Needleman-Wunsch and Smith-Waterman (SW) algos
 
-1981 3-page "Letter to the Editor" to the Journal of Molecular Biology: 
+1970 and updated in 1981 by SW
+
+https://www.sciencedirect.com/science/article/pii/0022283670900574
 
 https://dornsife.usc.edu/assets/sites/516/docs/papers/msw_papers/msw-042.pdf
 
@@ -35,7 +37,7 @@ Big O(n<sup>2</sup>)
 
 ![Screenshot from 2023-04-17 15-58-49](https://user-images.githubusercontent.com/1760683/232628163-2b570d4d-490d-4be7-9d1a-7359c8df1928.png)
 
-Example SW opimization:
+Example algo opimization:
 
 https://reader.elsevier.com/reader/sd/pii/S0019995885800462
 
@@ -53,7 +55,13 @@ https://github.com/wrpearson/fasta36
 
 ## Sequence searching
 
-k-mer dictionary method: O(1)
+**Heuristics**
+
+"In [mathematical optimization](https://en.wikipedia.org/wiki/Mathematical_optimization) and [computer science](https://en.wikipedia.org/wiki/Computer_science), heuristic (from Greek εὑρίσκω "I find, discover") is a technique designed for [solving a problem](https://en.wikipedia.org/wiki/Problem_solving) more quickly when classic methods are too slow for finding an approximate solution, or when classic methods fail to find any exact solution. This is achieved by trading optimality, completeness, [accuracy, or precision](https://en.wikipedia.org/wiki/Accuracy_and_precision) for speed. In a way, it can be considered a shortcut."
+
+https://en.wikipedia.org/wiki/Heuristic_(computer_science)
+
+### k-mer dictionary method: O(1)
 
 Query and target sequences are broken chunks of length k.  Target sequences are put into memory in the form of a dictionary.  Query chunks are then searched against that dictionary.
 
@@ -85,17 +93,13 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6883579/
 
 ### Hidden Markov Model
 
-Fav MSA tool:
-
-HMMER (HMALIGN and HMSEARCH) and Infernal (CMALIGN and CMSEARCH) - http://eddylab.org/
+Fav MSA tool: HMMER (HMALIGN and HMSEARCH) and Infernal (CMALIGN and CMSEARCH) - http://eddylab.org/
 
 Initial multiple alignment is extremely costly but adding subsequent sequences has O(n) complexity.
 
 Hidden Markov chain is used to predict weather forecasts and stock market values.
 
 Multiple alignments are the backbone of phylogenetics which is really the backbone for how we curate reference sequences.  In general, phylogenetics offer a way to group and sort sequences and create phylogentic trees.
-
-Favorite molmicro tools and software packages:
 
 ## Sequence classification
 
