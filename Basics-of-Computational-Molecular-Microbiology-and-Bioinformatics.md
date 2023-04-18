@@ -101,7 +101,7 @@ Initial multiple alignment is extremely costly but adding subsequent sequences h
 
 Hidden Markov chain is used to predict weather forecasts and stock market values.
 
-Multiple alignments are the backbone of phylogenetics which is really the backbone for how we curate reference sequences.  In general, phylogenetics offer a way to group and sort sequences, create phylogenetic trees and doing phylogenetic sequence classifications.
+Multiple alignments are the backbone of phylogenetics which is really the backbone for how we curate reference sequences.  In general, phylogenetics offer a way to group and sort sequences, create phylogenetic trees and make phylogenetic sequence classifications.
 
 ## Sequence classification
 
