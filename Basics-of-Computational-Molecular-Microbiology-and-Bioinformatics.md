@@ -22,7 +22,7 @@ https://dornsife.usc.edu/assets/sites/516/docs/papers/msw_papers/msw-042.pdf
 
 Offers a guaranteed optimal alignment based on chosen scoring values: 
 
-1. gap/insertion penalty (or reward) plus gap extension penalty
+1. gap/insertion penalty (or reward) plus extension penalty
 1. mismatches penalty (or reward)
 1. matches
 1. Substitution matrix can be provided with more detailed scoring depending on mutation rate probabilities
